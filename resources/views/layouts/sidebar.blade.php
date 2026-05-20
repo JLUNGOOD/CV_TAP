@@ -28,13 +28,13 @@
             <span>Dashboard</span>
         </a>
 
-        {{-- <a href="#"
+        <a href="{{ url('/pembagianHarian') }}"
             class="flex items-center gap-4 px-5 py-4 rounded-2xl bg-slate-700/40 hover:bg-blue-500 transition-all">
             <span class="text-2xl">📈</span>
-            <span>Analytics</span>
+            <span>Pembagian Harian</span>
         </a>
 
-        <a href="#"
+        <!-- <a href="#"
             class="flex items-center gap-4 px-5 py-4 rounded-2xl bg-slate-700/40 hover:bg-blue-500 transition-all">
             <span class="text-2xl">👥</span>
             <span>Users</span>
@@ -43,8 +43,8 @@
         <a href="#"
             class="flex items-center gap-4 px-5 py-4 rounded-2xl bg-slate-700/40 hover:bg-blue-500 transition-all">
             <span class="text-2xl">📝</span>
-            <span>Reports</span>
-        </a> --}}
+            <span>Reports</span> -->
+        </a> 
 
         <a href="{{ url('/calculator') }}"
             class="flex items-center gap-4 px-5 py-4 rounded-2xl bg-slate-700/40 hover:bg-blue-500 transition-all">
