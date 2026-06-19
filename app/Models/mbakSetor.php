@@ -5,7 +5,7 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 
-class mbak_setor extends Model
+class mbakSetor extends Model
 {
     protected $table = 'mbak_setor';
 

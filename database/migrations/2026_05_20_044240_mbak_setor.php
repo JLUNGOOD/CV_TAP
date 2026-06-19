@@ -16,6 +16,7 @@ return new class extends Migration
         $table->string('nama_mbak');
         $table->enum('shift', ['1', '2']);
         $table->enum('role', ['produksi', 'qc'])->default('produksi');
+        $table->enum('rasa', ['asin', 'pedas', 'bawang', 'daun_jeruk', 'mi_goreng']);
         $table->integer('karung_setor')->default(0);
         $table->timestamps();
     });

@@ -14,8 +14,8 @@ class userSeeder extends Seeder
     public function run(): void
     {
         User::create([
-            'name' => 'Admin',
-            'email' => 'admin@gmail.com',
+            'name' => 'Alwan Alawi',
+            'email' => 'alwanalawi1@gmail.com',
             'password' => Hash::make('12345678'),
         ]);
     }

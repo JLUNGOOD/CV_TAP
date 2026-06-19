@@ -19,5 +19,5 @@ Route::get('/dashboard', [DashboardController::class, 'showDashboard'])->name('d
 Route::get('/calculator', [CalculatorController::class, 'showCalculator'])->name('calculator');
 Route::post('/calculator', [CalculatorController::class, 'calculate'])->name('calculator.calculate');
 
-Route::get('/pembagianHarian', [pembagianHarianCOntroller::class, 'mbak'])->name('calculator');
-Route::post('/pembagianHarian', [pembagianHarianCOntroller::class, 'mbak_setor'])->name('calculator.calculate');
+Route::get('/pembagianHarian', [pembagianHarianCOntroller::class, 'mbak'])->name('mbk');
+Route::post('/pembagianHarian', [pembagianHarianCOntroller::class, 'mbak_setor'])->name('mbk.setor');
